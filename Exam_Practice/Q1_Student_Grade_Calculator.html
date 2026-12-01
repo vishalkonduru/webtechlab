@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade</title>
+</head>
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <script>
+        function calculateGrade(marks) {
+            if (marks >= 90) {
+                return "Grade A";
+            }
+            else if (marks >= 80) {
+                return "Grade B";
+            }
+            else if (marks >= 70) {
+                return "Grade C";
+            }
+            else if (marks >= 60) {
+                return "Grade D";
+            }
+            else {
+                return "Grade F";
+            }
+        }
+
+        let marks = parseInt(prompt("Enter student marks:"));
+        let grade = calculateGrade(marks);
+
+        document.write("Marks: " + marks + "<br>");
+        document.write("Grade: " + grade);
+    </script>
+
+</body>
+</html>
